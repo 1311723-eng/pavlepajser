@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moj prvi sajt</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f5f9;
+      color: #222;
+      text-align: center;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 35px 20px;
+    }
+    main {
+      max-width: 700px;
+      margin: 35px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: 0;
+      padding: 12px 20px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover { background: #1d4ed8; }
+    footer {
+      margin-top: 35px;
+      padding: 18px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dobrodošli na moj sajt!</h1>
+    <p>Ovo je moj prvi HTML sajt.</p>
+  </header>
+
+  <main>
+    <h2>O meni</h2>
+    <p>Zdravo! Ovo je jednostavan primer sajta napravljen pomoću HTML-a i CSS-a.</p>
+    <h2>Šta je HTML?</h2>
+    <p>HTML je jezik koji se koristi za pravljenje strukture internet stranica.</p>
+    <button onclick="prikaziPoruku()">Klikni ovde</button>
+    <p id="poruka"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Moj prvi sajt</p>
+  </footer>
+
+  <script>
+    function prikaziPoruku() {
+      document.getElementById("poruka").textContent = "Uspešno si kliknuo dugme!";
+    }
+  </script>
+</body>
+</html>
